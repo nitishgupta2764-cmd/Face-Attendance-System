@@ -1,0 +1,12 @@
+﻿venv/
+!venv/attendance_pro.py
+!venv/attendance.py
+!venv/students.json
+__pycache__/
+*.pyc
+dataset/
+trainer/*.yml
+attendance/*.csv
+unknown_faces/
+.DS_Store
+Thumbs.db
